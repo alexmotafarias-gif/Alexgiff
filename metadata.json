@@ -1,0 +1,8 @@
+{
+  "name": "Remix DR Limpa Tudo DF",
+  "description": "Aplicativo de agendamento de higienização profissional de estofados, sofás, colchões, poltronas e tapetes para a DR Limpa Tudo DF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
